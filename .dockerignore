@@ -1,0 +1,11 @@
+frontend/
+docs/
+tests/
+*.pyc
+__pycache__/
+.env
+.git/
+.vscode/
+venv/
+node_modules/
+*.md
